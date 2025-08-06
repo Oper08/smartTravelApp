@@ -1,0 +1,93 @@
+.route-planner {
+    padding: 2rem;
+    background-color: #fff;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+    max-width: 900px;
+    margin: 2rem auto;
+    font-family: "Segoe UI", sans-serif;
+    color: #333;
+  }
+  
+  .route-planner h2 {
+    font-size: 24px;
+    margin-bottom: 0.5rem;
+    color: #e91e63;
+  }
+  
+  .route-planner p {
+    font-size: 16px;
+    margin-bottom: 1rem;
+  }
+  
+  .route-planner .btn {
+    background-color: #e91e63;
+    color: #fff;
+    padding: 10px 18px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+  }
+  
+  .route-planner .btn:hover {
+    background-color: #c2185b;
+  }
+  
+  .route-points {
+    margin-top: 1.5rem;
+  }
+  
+  .route-points h4 {
+    margin-bottom: 0.5rem;
+    color: #444;
+  }
+  
+  .route-points ul {
+    list-style: none;
+    padding-left: 0;
+  }
+  
+  .route-points li {
+    background-color: #f7f7f7;
+    padding: 8px 12px;
+    margin-bottom: 5px;
+    border-left: 4px solid #e91e63;
+    border-radius: 4px;
+    font-size: 14px;
+  }
+  .route-planner {
+    padding: 2rem;
+    max-width: 900px;
+    margin: auto;
+    text-align: center;
+  }
+  
+  .map-container {
+    height: 500px;
+    width: 100%;
+    border-radius: 10px;
+    overflow: hidden;
+    margin-top: 1rem;
+  }
+  
+  .route-info {
+    margin-top: 1rem;
+    text-align: left;
+  }
+  
+  .clear-button {
+    margin-top: 1rem;
+    padding: 8px 16px;
+    background-color: #ff5c5c;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.3s ease;
+  }
+  
+  .clear-button:hover {
+    background-color: #ff3c3c;
+  }
+    

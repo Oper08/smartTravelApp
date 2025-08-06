@@ -1,0 +1,54 @@
+.dashboard-container {
+    padding: 40px 20px;
+    max-width: 900px;
+    margin: 0 auto;
+    color: #fefefe;
+    font-family: 'Segoe UI', sans-serif;
+  }
+  
+  .dashboard-title {
+    font-size: 2.5rem;
+    color: #ff5fa2;
+    margin-bottom: 10px;
+  }
+  
+  .dashboard-subtitle {
+    font-size: 1.1rem;
+    margin-bottom: 30px;
+    color: #ccc;
+  }
+  
+  .dashboard-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-bottom: 40px;
+  }
+  
+  .dashboard-btn {
+    background-color: #ff5fa2;
+    color: #fff;
+    padding: 12px 24px;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: 500;
+    transition: background-color 0.3s ease;
+  }
+  
+  .dashboard-btn:hover {
+    background-color: #e54d8f;
+  }
+  
+  .dashboard-section {
+    background-color: #1e1e1e;
+    padding: 30px;
+    border-radius: 10px;
+    border: 1px solid #333;
+  }
+  
+  .dashboard-section h2 {
+    margin-bottom: 10px;
+    font-size: 1.6rem;
+    color: #ff5fa2;
+  }
+  

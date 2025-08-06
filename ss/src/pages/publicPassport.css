@@ -1,0 +1,224 @@
+.public-passport {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 30px;
+    background-color: #1a1a1a;
+    border-radius: 16px;
+    color: #fff;
+    font-family: 'Segoe UI', sans-serif;
+    box-shadow: 0 0 12px rgba(255, 105, 180, 0.2);
+  }
+  
+  .passport-header h1 {
+    font-size: 2rem;
+    color: #ff69b4;
+    margin-bottom: 10px;
+  }
+  
+  .bio {
+    font-style: italic;
+    color: #ccc;
+    margin-bottom: 30px;
+  }
+  
+  .passport-achievements,
+  .passport-trips {
+    margin-bottom: 30px;
+  }
+  
+  .passport-achievements ul {
+    list-style: none;
+    padding-left: 0;
+  }
+  
+  .passport-achievements li {
+    background: #2c2c2c;
+    margin-bottom: 10px;
+    padding: 10px;
+    border-radius: 8px;
+  }
+  
+  .trip-card {
+    background: #2c2c2c;
+    padding: 15px;
+    border-radius: 10px;
+    margin-bottom: 15px;
+  }
+  
+  .trip-card h4 {
+    color: #ff80ab;
+    margin-bottom: 5px;
+  }
+  .public-passport {
+    padding: 40px;
+    max-width: 900px;
+    margin: 0 auto;
+    background-color: #1a1a1a;
+    color: #f0f0f0;
+    border-radius: 12px;
+    box-shadow: 0 0 20px rgba(255, 192, 203, 0.2);
+  }
+  
+  .passport-header {
+    text-align: center;
+    margin-bottom: 30px;
+  }
+  
+  .passport-header h1 {
+    font-size: 2.5rem;
+    color: #ff99cc;
+    margin-bottom: 10px;
+  }
+  
+  .bio {
+    font-style: italic;
+    color: #cccccc;
+  }
+  
+  .passport-achievements,
+  .passport-trips {
+    margin-top: 40px;
+  }
+  
+  .passport-achievements h3,
+  .passport-trips h3 {
+    font-size: 1.5rem;
+    color: #ff66aa;
+    margin-bottom: 15px;
+  }
+  
+  .passport-achievements ul {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+  
+  .passport-achievements li {
+    background-color: #2a2a2a;
+    padding: 10px 15px;
+    border-radius: 8px;
+    border: 1px solid #ff99cc;
+  }
+  
+  .trip-card {
+    background-color: #2a2a2a;
+    padding: 20px;
+    border-radius: 10px;
+    border: 1px solid #ff99cc;
+    margin-bottom: 20px;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+  }
+  
+  .trip-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 4px 12px rgba(255, 153, 204, 0.3);
+  }
+  
+  .trip-card h4 {
+    color: #ff99cc;
+    margin-bottom: 8px;
+    font-size: 1.3rem;
+  }
+  
+  .trip-card p {
+    color: #dddddd;
+  }
+  .avatar {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid #ff99cc;
+    margin-bottom: 15px;
+  }
+  
+  .share-button {
+    margin-top: 10px;
+    background-color: #ff66aa;
+    color: #fff;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background 0.3s;
+  }
+  
+  .share-button:hover {
+    background-color: #ff3388;
+  }
+  
+  .passport-gallery {
+    margin-top: 40px;
+  }
+  
+  .passport-gallery h3 {
+    color: #ff66aa;
+    margin-bottom: 15px;
+  }
+  
+  .gallery-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+  
+  .gallery-grid img {
+    width: calc(33.33% - 8px);
+    height: 180px;
+    object-fit: cover;
+    border-radius: 10px;
+    border: 1px solid #ff99cc;
+  }
+  .trip-actions {
+    margin-top: 10px;
+  }
+  
+  .like-btn {
+    background-color: transparent;
+    color: #ff6688;
+    border: none;
+    font-size: 16px;
+    cursor: pointer;
+    margin-right: 10px;
+    transition: transform 0.2s;
+  }
+  .like-btn:hover {
+    transform: scale(1.1);
+  }
+  
+  .comments-section {
+    margin-top: 10px;
+  }
+  
+  .comments-section input {
+    padding: 6px 10px;
+    border-radius: 6px;
+    border: 1px solid #4e4e4e;
+    width: 70%;
+    margin-right: 6px;
+  }
+  
+  .comment-btn {
+    background-color: #eee;
+    border: none;
+    padding: 6px 10px;
+    cursor: pointer;
+    border-radius: 6px;
+  }
+  
+  .comments-list {
+    margin-top: 8px;
+    padding-left: 0;
+    list-style: none;
+  }
+  
+  .comments-list li {
+    background: #2e2e2e;
+    margin-bottom: 5px;
+    padding: 6px 10px;
+    border-radius: 6px;
+  }
+        

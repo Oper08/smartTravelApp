@@ -1,0 +1,39 @@
+.achievements-container {
+    max-width: 700px;
+    margin: auto;
+    padding: 2rem;
+    background-color: #fff0f8;
+    border-radius: 16px;
+    box-shadow: 0 4px 12px rgba(255, 90, 150, 0.2);
+  }
+  
+  .achievement-list {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+  }
+  
+  .achievement-card {
+    display: flex;
+    justify-content: space-between;
+    padding: 1rem 1.5rem;
+    border-radius: 10px;
+    background-color: #ffe6f0;
+    border-left: 6px solid #ffaad4;
+    transition: 0.3s;
+  }
+  
+  .achievement-card.unlocked {
+    background-color: #e0ffe8;
+    border-left: 6px solid #6de38e;
+  }
+  
+  .achievement-card.locked {
+    opacity: 0.6;
+  }
+  
+  .achievement-card .status {
+    font-weight: bold;
+    font-size: 0.9rem;
+  }
+  

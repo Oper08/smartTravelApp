@@ -1,0 +1,50 @@
+.trip-emotions {
+    padding: 20px;
+    background-color: #fff0f5;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+    margin: 20px auto;
+    max-width: 700px;
+  }
+  
+  .trip-emotions h3 {
+    text-align: center;
+    color: #cc3366;
+    margin-bottom: 20px;
+  }
+  
+  .emotions-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+  }
+  
+  .emotion-card {
+    padding: 15px;
+    border: 2px solid transparent;
+    background: #fff;
+    border-radius: 12px;
+    cursor: pointer;
+    text-align: center;
+    transition: all 0.2s ease;
+    width: 110px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+  }
+  
+  .emotion-card:hover {
+    transform: scale(1.05);
+    border-color: #ff99cc;
+  }
+  
+  .emotion-card.selected {
+    background-color: #ffe6f0;
+    border-color: #ff66a3;
+  }
+  
+  .emoji {
+    font-size: 24px;
+    display: block;
+    margin-bottom: 5px;
+  }
+  

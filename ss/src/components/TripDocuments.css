@@ -1,0 +1,28 @@
+.travel-documents {
+    padding: 2rem;
+    background: #fff0f5;
+    border-radius: 12px;
+    max-width: 600px;
+    margin: auto;
+  }
+  
+  .upload-section {
+    display: flex;
+    gap: 1rem;
+    margin-bottom: 1.5rem;
+  }
+  
+  .documents-list {
+    list-style: none;
+    padding: 0;
+  }
+  
+  .documents-list li {
+    display: flex;
+    justify-content: space-between;
+    background-color: #ffe4e1;
+    margin-bottom: 0.5rem;
+    padding: 0.5rem 1rem;
+    border-radius: 8px;
+  }
+  

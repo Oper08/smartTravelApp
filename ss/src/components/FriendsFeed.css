@@ -1,0 +1,63 @@
+.friends-feed-container {
+    max-width: 900px;
+    margin: auto;
+    padding: 2rem;
+  }
+  
+  .feed-list {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+  }
+  
+  .feed-card {
+    background-color: #fff0f6;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(255, 100, 150, 0.2);
+    transition: transform 0.3s;
+  }
+  
+  .feed-card:hover {
+    transform: scale(1.01);
+  }
+  
+  .feed-header {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    padding: 1rem;
+  }
+  
+  .avatar {
+    width: 55px;
+    height: 55px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid #ff89c0;
+  }
+  
+  .date {
+    color: #999;
+    font-size: 0.9rem;
+  }
+  
+  .trip-img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+  }
+  
+  .feed-content {
+    padding: 1rem;
+  }
+  
+  .feed-content h3 {
+    margin-bottom: 0.5rem;
+  }
+  
+  .emotion {
+    font-style: italic;
+    color: #666;
+  }
+  
